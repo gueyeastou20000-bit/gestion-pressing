@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GestionPressing.Modules.Retail/1.0.0": {
+        "dependencies": {
+          "GestionPressing.Core": "1.0.0"
+        },
+        "runtime": {
+          "GestionPressing.Modules.Retail.dll": {}
+        }
+      },
+      "GestionPressing.Core/1.0.0": {
+        "runtime": {
+          "GestionPressing.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GestionPressing.Modules.Retail/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GestionPressing.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

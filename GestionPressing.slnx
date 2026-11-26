@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GestionPressing.Core/GestionPressing.Core.csproj" />
+    <Project Path="src/GestionPressing.Desktop/GestionPressing.Desktop.csproj" />
+    <Project Path="src/GestionPressing.Infrastructure/GestionPressing.Infrastructure.csproj" />
+    <Project Path="src/GestionPressing.Modules.Laundry/GestionPressing.Modules.Laundry.csproj" />
+    <Project Path="src/GestionPressing.Modules.Retail/GestionPressing.Modules.Retail.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GestionPressing.Tests/GestionPressing.Tests.csproj" />
+  </Folder>
+</Solution>

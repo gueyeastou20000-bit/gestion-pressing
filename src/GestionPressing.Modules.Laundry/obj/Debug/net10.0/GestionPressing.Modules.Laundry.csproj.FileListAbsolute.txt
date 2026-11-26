@@ -1,0 +1,15 @@
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\bin\Debug\net10.0\GestionPressing.Modules.Laundry.deps.json
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\bin\Debug\net10.0\GestionPressing.Modules.Laundry.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\bin\Debug\net10.0\GestionPressing.Modules.Laundry.pdb
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\bin\Debug\net10.0\GestionPressing.Core.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\bin\Debug\net10.0\GestionPressing.Core.pdb
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.csproj.AssemblyReference.cache
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.AssemblyInfoInputs.cache
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.AssemblyInfo.cs
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.csproj.CoreCompileInputs.cache
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionP.5A589B3E.Up2Date
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\refint\GestionPressing.Modules.Laundry.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\GestionPressing.Modules.Laundry.pdb
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Modules.Laundry\obj\Debug\net10.0\ref\GestionPressing.Modules.Laundry.dll

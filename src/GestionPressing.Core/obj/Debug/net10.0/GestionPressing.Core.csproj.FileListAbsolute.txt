@@ -1,0 +1,11 @@
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\bin\Debug\net10.0\GestionPressing.Core.deps.json
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\bin\Debug\net10.0\GestionPressing.Core.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\bin\Debug\net10.0\GestionPressing.Core.pdb
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\GestionPressing.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\GestionPressing.Core.AssemblyInfoInputs.cache
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\GestionPressing.Core.AssemblyInfo.cs
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\GestionPressing.Core.csproj.CoreCompileInputs.cache
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\GestionPressing.Core.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\refint\GestionPressing.Core.dll
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\GestionPressing.Core.pdb
+C:\Users\COMPUTER STORES\Documents\GitHub\gestion-pressing\gestion-pressing\src\GestionPressing.Core\obj\Debug\net10.0\ref\GestionPressing.Core.dll

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GestionPressing.Core\GestionPressing.Core.csproj" />
+    <ProjectReference Include="..\GestionPressing.Infrastructure\GestionPressing.Infrastructure.csproj" />
+    <ProjectReference Include="..\GestionPressing.Modules.Laundry\GestionPressing.Modules.Laundry.csproj" />
+    <ProjectReference Include="..\GestionPressing.Modules.Retail\GestionPressing.Modules.Retail.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
